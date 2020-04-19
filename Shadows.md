@@ -2,4 +2,5 @@ We can add it to both
 box:box-shadow
 text: text-shadow
 syntax:text-shadow/box-shadow:right-offset bottom-offset spread color;
-eg: text-shadow 4px 4px #ccc
+eg: text-shadow 4px 4px #ccc (but in this case it'll just look like the copy of the text)
+text-shadow 4px 4px 8px #ccc - high value will make text more blur.
