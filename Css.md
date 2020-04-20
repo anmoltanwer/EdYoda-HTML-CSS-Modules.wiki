@@ -1,0 +1,1 @@
+Text-transform: uppercase; to make the tesxt upper case
