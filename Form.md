@@ -20,3 +20,8 @@ Input type
 reset: use to clear the form(goes to default value which is empty)
 date: specifies the date(we can also restrict:max,min="1999-10-19")
 file:open the file browser(name="image,doc")
+Input attribute
+placeholder:Give info about what is need to be written inside the textbox, it replaces lable,  
+  placeholder="full name"
+autofocus: Blue outline will be highlighted with blinking cursor inside it. <input type="" autofocus>
+Multiple: to select multiple options <input type="" multiple>
