@@ -4,3 +4,6 @@ value will give the name work as a lable
 
 <select name="xyz">
 <option value="" > 
+There are 2 methods get and post
+By default its GET, while using get all the information submitted will be visible on address bar. Its limit is 3000 words. We can't use it for sending security information.
+In Post, submitted info is not visible on address bar.
