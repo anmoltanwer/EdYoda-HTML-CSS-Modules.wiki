@@ -15,3 +15,7 @@ Datalist
 <option value="">
 </datalist>
 It works as both textbox and dropdown
+
+Input type
+reset: use to clear the form(goes to default value which is empty)
+date: specifies the date(we can also restrict:max,min="1999-10-19")
