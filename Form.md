@@ -28,4 +28,4 @@ Validation attribute
 1.required: mandatory to fill<input type="" required>
 2.Maxlength: max length for the attribute, maxlength="8"
 3.Min and Max:Range of min and max characters, eg age <input type="number" min="18" max="50">
-4.
+
