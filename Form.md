@@ -7,3 +7,11 @@ value will give the name work as a lable
 There are 2 methods get and post
 By default its GET, while using get all the information submitted will be visible on address bar. Its limit is 3000 words. We can't use it for sending security information.
 In Post, submitted info is not visible on address bar.
+Datalist
+<input list="" name="">
+<datalist id="">
+<option value="">
+<option value="">
+<option value="">
+</datalist>
+It works as both textbox and dropdown
