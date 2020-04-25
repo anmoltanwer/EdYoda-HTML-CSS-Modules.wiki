@@ -11,6 +11,12 @@ flex-wrap:wrap;(flex will cover all over-flowing elements)
 flex-wrap:wrap-reverse;(flex will cover all over-flowing elements in reverse order)
 flex-wrap:nowrap;(if you don't want to wrap)
 a. align-items 
+we use flex-grow and flex-shrink property only with align-items by default its 0.(can't use it together) 
+flex-grow:1;
+
 align-items: strech(by default) center,flex-start,flex-end . 
 b.align-content= It is also used to align items along the cross axis. It works only when flex is wrapped around multiple lines.
 align-content:space-around,flex-start,flex-end,space-around,strech,center,
+flex-basis:100;(default 120px)
+order:1,2,3,4...-1,-2
+align-self:flex-start,flex-end, center
